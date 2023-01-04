@@ -1,3 +1,4 @@
+//
 // Date Last Modified: November 10, 2020
 // Modified by: TM
 // Comments: This javascript receives json events from AWS CloudWatch Event rules, formats the data
@@ -309,3 +310,4 @@ function GetEnvironmentVariable(name)
 //   
 //
 };
+//
